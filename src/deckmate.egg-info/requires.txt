@@ -1,0 +1,12 @@
+python-pptx
+pdfplumber
+PyYAML
+chromadb>=0.5
+openai>=1.14
+python-dotenv>=1.0
+
+[dev]
+pytest
+
+[ui]
+streamlit>=1.33

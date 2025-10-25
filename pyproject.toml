@@ -1,0 +1,24 @@
+[project]
+name = "deckmate"
+version = "0.1.0"
+description = "PPTX-powered RAG chatbot"
+requires-python = ">=3.9"
+dependencies = [
+  "python-pptx",
+  "pdfplumber",
+  "PyYAML",
+  "chromadb>=0.5",
+  "openai>=1.14",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+ui = [
+  "streamlit>=1.33",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

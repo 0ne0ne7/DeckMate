@@ -1,0 +1,313 @@
+2025-10-24 23:00:16,215 - deckmate.ingest.deck_loader - INFO - Writing 1q21_earnings_presentation.pdf chunks to data/processed/text/1q21_earnings_presentation.txt
+2025-10-24 23:00:16,689 - deckmate.ingest.deck_loader - INFO - Writing 1q24_earnings_presentation_vfinal.pdf chunks to data/processed/text/1q24_earnings_presentation_vfinal.txt
+2025-10-24 23:00:17,110 - deckmate.ingest.deck_loader - INFO - Writing 3q20_earnings_presentation.pdf chunks to data/processed/text/3q20_earnings_presentation.txt
+2025-10-24 23:00:17,606 - deckmate.ingest.deck_loader - INFO - Writing 4q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/4q23_earnings_presentation_vfinal.txt
+2025-10-24 23:00:18,110 - deckmate.ingest.deck_loader - INFO - Writing 4q24_earnings_presentation.pdf chunks to data/processed/text/4q24_earnings_presentation.txt
+2025-10-24 23:00:18,606 - deckmate.ingest.deck_loader - INFO - Writing 4q21_earnings_presentation.pdf chunks to data/processed/text/4q21_earnings_presentation.txt
+2025-10-24 23:00:18,983 - deckmate.ingest.deck_loader - INFO - Writing 1q23_earnings_presentation.pdf chunks to data/processed/text/1q23_earnings_presentation.txt
+2025-10-24 23:00:19,437 - deckmate.ingest.deck_loader - INFO - Writing 2q24_earnings_presentation.pdf chunks to data/processed/text/2q24_earnings_presentation.txt
+2025-10-24 23:00:19,935 - deckmate.ingest.deck_loader - INFO - Writing 3q22_earnings_presentation.pdf chunks to data/processed/text/3q22_earnings_presentation.txt
+2025-10-24 23:00:20,487 - deckmate.ingest.deck_loader - INFO - Writing 2q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/2q23_earnings_presentation_vfinal.txt
+2025-10-24 23:00:20,945 - deckmate.ingest.deck_loader - INFO - Writing 1q25_earnings_presentation.pdf chunks to data/processed/text/1q25_earnings_presentation.txt
+2025-10-24 23:00:21,286 - deckmate.ingest.deck_loader - INFO - Writing 1Q20 Earnings Presentation.pdf chunks to data/processed/text/1Q20 Earnings Presentation.txt
+2025-10-24 23:00:21,730 - deckmate.ingest.deck_loader - INFO - Writing 2q22_earnings_presentation.pdf chunks to data/processed/text/2q22_earnings_presentation.txt
+2025-10-24 23:00:22,160 - deckmate.ingest.deck_loader - INFO - Writing 2q25_earnings_presentation.pdf chunks to data/processed/text/2q25_earnings_presentation.txt
+2025-10-24 23:00:22,545 - deckmate.ingest.deck_loader - INFO - Writing 2Q20 Earnings Presentation.pdf chunks to data/processed/text/2Q20 Earnings Presentation.txt
+2025-10-24 23:00:22,969 - deckmate.ingest.deck_loader - INFO - Writing 1q22_earnings_presentation.pdf chunks to data/processed/text/1q22_earnings_presentation.txt
+2025-10-24 23:00:23,400 - deckmate.ingest.deck_loader - INFO - Writing 4q20_earnings_presentation.pdf chunks to data/processed/text/4q20_earnings_presentation.txt
+2025-10-24 23:00:23,904 - deckmate.ingest.deck_loader - INFO - Writing 3q24_earnings_presentation.pdf chunks to data/processed/text/3q24_earnings_presentation.txt
+2025-10-24 23:00:24,399 - deckmate.ingest.deck_loader - INFO - Writing 4q22_earnings_presentation.pdf chunks to data/processed/text/4q22_earnings_presentation.txt
+2025-10-24 23:00:24,976 - deckmate.ingest.deck_loader - INFO - Writing 3q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/3q23_earnings_presentation_vfinal.txt
+2025-10-24 23:00:25,077 - deckmate.processing.chunker - INFO - Chunking 20 files with 16 workers
+2025-10-24 23:00:25,080 - deckmate.processing.chunker - INFO - Chunked 1q23_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:00:25,081 - deckmate.processing.chunker - INFO - Chunked 1q21_earnings_presentation.txt           ->    1 chunks in 0.00s
+2025-10-24 23:00:25,081 - deckmate.processing.chunker - INFO - Chunked 1q24_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 1Q20 Earnings Presentation.txt           ->   23 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 1q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 2q22_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 1q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 2q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:00:25,082 - deckmate.processing.chunker - INFO - Chunked 2q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 2Q20 Earnings Presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 3q20_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 2q24_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 3q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 3q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 3q24_earnings_presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 4q22_earnings_presentation.txt           ->   28 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 4q20_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 4q23_earnings_presentation_vfinal.txt    ->   27 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 4q21_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Chunked 4q24_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:00:25,083 - deckmate.processing.chunker - INFO - Finished chunking 20 files in 0.01s
+2025-10-24 23:00:25,134 - deckmate.vectorstore.store - INFO - Embedding 1Q20 Earnings Presentation.jsonl
+2025-10-24 23:01:59,010 - deckmate.ingest.deck_loader - INFO - Writing 1q21_earnings_presentation.pdf chunks to data/processed/text/1q21_earnings_presentation.txt
+2025-10-24 23:01:59,488 - deckmate.ingest.deck_loader - INFO - Writing 1q24_earnings_presentation_vfinal.pdf chunks to data/processed/text/1q24_earnings_presentation_vfinal.txt
+2025-10-24 23:01:59,907 - deckmate.ingest.deck_loader - INFO - Writing 3q20_earnings_presentation.pdf chunks to data/processed/text/3q20_earnings_presentation.txt
+2025-10-24 23:02:00,410 - deckmate.ingest.deck_loader - INFO - Writing 4q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/4q23_earnings_presentation_vfinal.txt
+2025-10-24 23:02:00,916 - deckmate.ingest.deck_loader - INFO - Writing 4q24_earnings_presentation.pdf chunks to data/processed/text/4q24_earnings_presentation.txt
+2025-10-24 23:02:01,411 - deckmate.ingest.deck_loader - INFO - Writing 4q21_earnings_presentation.pdf chunks to data/processed/text/4q21_earnings_presentation.txt
+2025-10-24 23:02:01,786 - deckmate.ingest.deck_loader - INFO - Writing 1q23_earnings_presentation.pdf chunks to data/processed/text/1q23_earnings_presentation.txt
+2025-10-24 23:02:02,228 - deckmate.ingest.deck_loader - INFO - Writing 2q24_earnings_presentation.pdf chunks to data/processed/text/2q24_earnings_presentation.txt
+2025-10-24 23:02:02,679 - deckmate.ingest.deck_loader - INFO - Writing 3q22_earnings_presentation.pdf chunks to data/processed/text/3q22_earnings_presentation.txt
+2025-10-24 23:02:03,234 - deckmate.ingest.deck_loader - INFO - Writing 2q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/2q23_earnings_presentation_vfinal.txt
+2025-10-24 23:02:03,692 - deckmate.ingest.deck_loader - INFO - Writing 1q25_earnings_presentation.pdf chunks to data/processed/text/1q25_earnings_presentation.txt
+2025-10-24 23:02:04,029 - deckmate.ingest.deck_loader - INFO - Writing 1Q20 Earnings Presentation.pdf chunks to data/processed/text/1Q20 Earnings Presentation.txt
+2025-10-24 23:02:04,472 - deckmate.ingest.deck_loader - INFO - Writing 2q22_earnings_presentation.pdf chunks to data/processed/text/2q22_earnings_presentation.txt
+2025-10-24 23:02:04,904 - deckmate.ingest.deck_loader - INFO - Writing 2q25_earnings_presentation.pdf chunks to data/processed/text/2q25_earnings_presentation.txt
+2025-10-24 23:02:05,291 - deckmate.ingest.deck_loader - INFO - Writing 2Q20 Earnings Presentation.pdf chunks to data/processed/text/2Q20 Earnings Presentation.txt
+2025-10-24 23:02:05,717 - deckmate.ingest.deck_loader - INFO - Writing 1q22_earnings_presentation.pdf chunks to data/processed/text/1q22_earnings_presentation.txt
+2025-10-24 23:02:06,142 - deckmate.ingest.deck_loader - INFO - Writing 4q20_earnings_presentation.pdf chunks to data/processed/text/4q20_earnings_presentation.txt
+2025-10-24 23:02:06,643 - deckmate.ingest.deck_loader - INFO - Writing 3q24_earnings_presentation.pdf chunks to data/processed/text/3q24_earnings_presentation.txt
+2025-10-24 23:02:07,125 - deckmate.ingest.deck_loader - INFO - Writing 4q22_earnings_presentation.pdf chunks to data/processed/text/4q22_earnings_presentation.txt
+2025-10-24 23:02:07,694 - deckmate.ingest.deck_loader - INFO - Writing 3q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/3q23_earnings_presentation_vfinal.txt
+2025-10-24 23:02:07,793 - deckmate.processing.chunker - INFO - Chunking 20 files with 16 workers
+2025-10-24 23:02:07,797 - deckmate.processing.chunker - INFO - Chunked 2q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:02:07,798 - deckmate.processing.chunker - INFO - Chunked 2Q20 Earnings Presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:02:07,799 - deckmate.processing.chunker - INFO - Chunked 1q23_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:02:07,799 - deckmate.processing.chunker - INFO - Chunked 1q21_earnings_presentation.txt           ->    1 chunks in 0.00s
+2025-10-24 23:02:07,800 - deckmate.processing.chunker - INFO - Chunked 1q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:02:07,800 - deckmate.processing.chunker - INFO - Chunked 1Q20 Earnings Presentation.txt           ->   23 chunks in 0.00s
+2025-10-24 23:02:07,800 - deckmate.processing.chunker - INFO - Chunked 1q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:02:07,800 - deckmate.processing.chunker - INFO - Chunked 2q22_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 2q24_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 1q24_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 4q20_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 3q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 3q20_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 3q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 4q22_earnings_presentation.txt           ->   28 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 4q23_earnings_presentation_vfinal.txt    ->   27 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 4q21_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 2q25_earnings_presentation.txt           ->   25 chunks in 0.01s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 4q24_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Chunked 3q24_earnings_presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:02:07,801 - deckmate.processing.chunker - INFO - Finished chunking 20 files in 0.01s
+2025-10-24 23:02:07,850 - deckmate.vectorstore.store - INFO - Embedding 1Q20 Earnings Presentation.jsonl
+2025-10-24 23:02:07,850 - deckmate.embeddings.embedder - INFO - Embedding 23 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,851 - deckmate.vectorstore.store - INFO - Embedding 1q21_earnings_presentation.jsonl
+2025-10-24 23:02:07,851 - deckmate.embeddings.embedder - INFO - Embedding 1 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,851 - deckmate.vectorstore.store - INFO - Embedding 1q22_earnings_presentation.jsonl
+2025-10-24 23:02:07,851 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,851 - deckmate.vectorstore.store - INFO - Embedding 1q23_earnings_presentation.jsonl
+2025-10-24 23:02:07,851 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,852 - deckmate.vectorstore.store - INFO - Embedding 1q24_earnings_presentation_vfinal.jsonl
+2025-10-24 23:02:07,852 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,852 - deckmate.vectorstore.store - INFO - Embedding 1q25_earnings_presentation.jsonl
+2025-10-24 23:02:07,853 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,853 - deckmate.vectorstore.store - INFO - Embedding 2Q20 Earnings Presentation.jsonl
+2025-10-24 23:02:07,853 - deckmate.embeddings.embedder - INFO - Embedding 26 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,853 - deckmate.vectorstore.store - INFO - Embedding 2q22_earnings_presentation.jsonl
+2025-10-24 23:02:07,854 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,854 - deckmate.vectorstore.store - INFO - Embedding 2q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:02:07,854 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,854 - deckmate.vectorstore.store - INFO - Embedding 2q24_earnings_presentation.jsonl
+2025-10-24 23:02:07,854 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,855 - deckmate.vectorstore.store - INFO - Embedding 2q25_earnings_presentation.jsonl
+2025-10-24 23:02:07,855 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,855 - deckmate.vectorstore.store - INFO - Embedding 3q20_earnings_presentation.jsonl
+2025-10-24 23:02:07,856 - deckmate.embeddings.embedder - INFO - Embedding 29 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,856 - deckmate.vectorstore.store - INFO - Embedding 3q22_earnings_presentation.jsonl
+2025-10-24 23:02:07,856 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,857 - deckmate.vectorstore.store - INFO - Embedding 3q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:02:07,857 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,857 - deckmate.vectorstore.store - INFO - Embedding 3q24_earnings_presentation.jsonl
+2025-10-24 23:02:07,857 - deckmate.embeddings.embedder - INFO - Embedding 26 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,858 - deckmate.vectorstore.store - INFO - Embedding 4q20_earnings_presentation.jsonl
+2025-10-24 23:02:07,858 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,858 - deckmate.vectorstore.store - INFO - Embedding 4q21_earnings_presentation.jsonl
+2025-10-24 23:02:07,858 - deckmate.embeddings.embedder - INFO - Embedding 29 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,859 - deckmate.vectorstore.store - INFO - Embedding 4q22_earnings_presentation.jsonl
+2025-10-24 23:02:07,859 - deckmate.embeddings.embedder - INFO - Embedding 28 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,859 - deckmate.vectorstore.store - INFO - Embedding 4q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:02:07,859 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-24 23:02:07,860 - deckmate.vectorstore.store - INFO - Embedding 4q24_earnings_presentation.jsonl
+2025-10-24 23:02:07,860 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:29,790 - deckmate.ingest.deck_loader - INFO - Writing 1q21_earnings_presentation.pdf chunks to data/processed/text/1q21_earnings_presentation.txt
+2025-10-24 23:09:30,271 - deckmate.ingest.deck_loader - INFO - Writing 1q24_earnings_presentation_vfinal.pdf chunks to data/processed/text/1q24_earnings_presentation_vfinal.txt
+2025-10-24 23:09:30,706 - deckmate.ingest.deck_loader - INFO - Writing 3q20_earnings_presentation.pdf chunks to data/processed/text/3q20_earnings_presentation.txt
+2025-10-24 23:09:31,225 - deckmate.ingest.deck_loader - INFO - Writing 4q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/4q23_earnings_presentation_vfinal.txt
+2025-10-24 23:09:31,744 - deckmate.ingest.deck_loader - INFO - Writing 4q24_earnings_presentation.pdf chunks to data/processed/text/4q24_earnings_presentation.txt
+2025-10-24 23:09:32,246 - deckmate.ingest.deck_loader - INFO - Writing 4q21_earnings_presentation.pdf chunks to data/processed/text/4q21_earnings_presentation.txt
+2025-10-24 23:09:32,628 - deckmate.ingest.deck_loader - INFO - Writing 1q23_earnings_presentation.pdf chunks to data/processed/text/1q23_earnings_presentation.txt
+2025-10-24 23:09:33,077 - deckmate.ingest.deck_loader - INFO - Writing 2q24_earnings_presentation.pdf chunks to data/processed/text/2q24_earnings_presentation.txt
+2025-10-24 23:09:33,546 - deckmate.ingest.deck_loader - INFO - Writing 3q22_earnings_presentation.pdf chunks to data/processed/text/3q22_earnings_presentation.txt
+2025-10-24 23:09:34,109 - deckmate.ingest.deck_loader - INFO - Writing 2q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/2q23_earnings_presentation_vfinal.txt
+2025-10-24 23:09:34,568 - deckmate.ingest.deck_loader - INFO - Writing 1q25_earnings_presentation.pdf chunks to data/processed/text/1q25_earnings_presentation.txt
+2025-10-24 23:09:34,912 - deckmate.ingest.deck_loader - INFO - Writing 1Q20 Earnings Presentation.pdf chunks to data/processed/text/1Q20 Earnings Presentation.txt
+2025-10-24 23:09:35,369 - deckmate.ingest.deck_loader - INFO - Writing 2q22_earnings_presentation.pdf chunks to data/processed/text/2q22_earnings_presentation.txt
+2025-10-24 23:09:35,809 - deckmate.ingest.deck_loader - INFO - Writing 2q25_earnings_presentation.pdf chunks to data/processed/text/2q25_earnings_presentation.txt
+2025-10-24 23:09:36,240 - deckmate.ingest.deck_loader - INFO - Writing 2Q20 Earnings Presentation.pdf chunks to data/processed/text/2Q20 Earnings Presentation.txt
+2025-10-24 23:09:36,676 - deckmate.ingest.deck_loader - INFO - Writing 1q22_earnings_presentation.pdf chunks to data/processed/text/1q22_earnings_presentation.txt
+2025-10-24 23:09:37,097 - deckmate.ingest.deck_loader - INFO - Writing 4q20_earnings_presentation.pdf chunks to data/processed/text/4q20_earnings_presentation.txt
+2025-10-24 23:09:37,605 - deckmate.ingest.deck_loader - INFO - Writing 3q24_earnings_presentation.pdf chunks to data/processed/text/3q24_earnings_presentation.txt
+2025-10-24 23:09:38,094 - deckmate.ingest.deck_loader - INFO - Writing 4q22_earnings_presentation.pdf chunks to data/processed/text/4q22_earnings_presentation.txt
+2025-10-24 23:09:38,727 - deckmate.ingest.deck_loader - INFO - Writing 3q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/3q23_earnings_presentation_vfinal.txt
+2025-10-24 23:09:38,830 - deckmate.processing.chunker - INFO - Chunking 20 files with 16 workers
+2025-10-24 23:09:38,834 - deckmate.processing.chunker - INFO - Chunked 1q24_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:09:38,835 - deckmate.processing.chunker - INFO - Chunked 1Q20 Earnings Presentation.txt           ->   23 chunks in 0.00s
+2025-10-24 23:09:38,835 - deckmate.processing.chunker - INFO - Chunked 1q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:09:38,836 - deckmate.processing.chunker - INFO - Chunked 2q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:09:38,837 - deckmate.processing.chunker - INFO - Chunked 1q23_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:09:38,837 - deckmate.processing.chunker - INFO - Chunked 2Q20 Earnings Presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:09:38,837 - deckmate.processing.chunker - INFO - Chunked 2q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:09:38,837 - deckmate.processing.chunker - INFO - Chunked 1q21_earnings_presentation.txt           ->    1 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 2q24_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 2q22_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 3q20_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 3q24_earnings_presentation.txt           ->   26 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 3q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 3q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 1q25_earnings_presentation.txt           ->   25 chunks in 0.01s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 4q20_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 4q21_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 4q23_earnings_presentation_vfinal.txt    ->   27 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 4q22_earnings_presentation.txt           ->   28 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Chunked 4q24_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-24 23:09:38,838 - deckmate.processing.chunker - INFO - Finished chunking 20 files in 0.01s
+2025-10-24 23:09:38,888 - deckmate.vectorstore.store - INFO - Embedding 1Q20 Earnings Presentation.jsonl
+2025-10-24 23:09:38,888 - deckmate.embeddings.embedder - INFO - Embedding 23 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,888 - deckmate.vectorstore.store - INFO - Embedding 1q21_earnings_presentation.jsonl
+2025-10-24 23:09:38,889 - deckmate.embeddings.embedder - INFO - Embedding 1 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,889 - deckmate.vectorstore.store - INFO - Embedding 1q22_earnings_presentation.jsonl
+2025-10-24 23:09:38,889 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,889 - deckmate.vectorstore.store - INFO - Embedding 1q23_earnings_presentation.jsonl
+2025-10-24 23:09:38,889 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,889 - deckmate.vectorstore.store - INFO - Embedding 1q24_earnings_presentation_vfinal.jsonl
+2025-10-24 23:09:38,890 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,890 - deckmate.vectorstore.store - INFO - Embedding 1q25_earnings_presentation.jsonl
+2025-10-24 23:09:38,890 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,890 - deckmate.vectorstore.store - INFO - Embedding 2Q20 Earnings Presentation.jsonl
+2025-10-24 23:09:38,890 - deckmate.embeddings.embedder - INFO - Embedding 26 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,890 - deckmate.vectorstore.store - INFO - Embedding 2q22_earnings_presentation.jsonl
+2025-10-24 23:09:38,891 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,891 - deckmate.vectorstore.store - INFO - Embedding 2q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:09:38,891 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,891 - deckmate.vectorstore.store - INFO - Embedding 2q24_earnings_presentation.jsonl
+2025-10-24 23:09:38,891 - deckmate.embeddings.embedder - INFO - Embedding 24 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,891 - deckmate.vectorstore.store - INFO - Embedding 2q25_earnings_presentation.jsonl
+2025-10-24 23:09:38,892 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,892 - deckmate.vectorstore.store - INFO - Embedding 3q20_earnings_presentation.jsonl
+2025-10-24 23:09:38,892 - deckmate.embeddings.embedder - INFO - Embedding 29 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,892 - deckmate.vectorstore.store - INFO - Embedding 3q22_earnings_presentation.jsonl
+2025-10-24 23:09:38,892 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,892 - deckmate.vectorstore.store - INFO - Embedding 3q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:09:38,893 - deckmate.embeddings.embedder - INFO - Embedding 25 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,893 - deckmate.vectorstore.store - INFO - Embedding 3q24_earnings_presentation.jsonl
+2025-10-24 23:09:38,893 - deckmate.embeddings.embedder - INFO - Embedding 26 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,893 - deckmate.vectorstore.store - INFO - Embedding 4q20_earnings_presentation.jsonl
+2025-10-24 23:09:38,893 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,894 - deckmate.vectorstore.store - INFO - Embedding 4q21_earnings_presentation.jsonl
+2025-10-24 23:09:38,894 - deckmate.embeddings.embedder - INFO - Embedding 29 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,895 - deckmate.vectorstore.store - INFO - Embedding 4q22_earnings_presentation.jsonl
+2025-10-24 23:09:38,895 - deckmate.embeddings.embedder - INFO - Embedding 28 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,895 - deckmate.vectorstore.store - INFO - Embedding 4q23_earnings_presentation_vfinal.jsonl
+2025-10-24 23:09:38,896 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-24 23:09:38,896 - deckmate.vectorstore.store - INFO - Embedding 4q24_earnings_presentation.jsonl
+2025-10-24 23:09:38,896 - deckmate.embeddings.embedder - INFO - Embedding 27 chunks with openai/text-embedding-3-large
+2025-10-25 01:28:02,261 - deckmate.ingest.deck_loader - INFO - Writing 1q21_earnings_presentation.pdf chunks to data/processed/text/1q21_earnings_presentation.txt
+2025-10-25 01:28:02,735 - deckmate.ingest.deck_loader - INFO - Writing 1q24_earnings_presentation_vfinal.pdf chunks to data/processed/text/1q24_earnings_presentation_vfinal.txt
+2025-10-25 01:28:03,157 - deckmate.ingest.deck_loader - INFO - Writing 3q20_earnings_presentation.pdf chunks to data/processed/text/3q20_earnings_presentation.txt
+2025-10-25 01:28:03,657 - deckmate.ingest.deck_loader - INFO - Writing 4q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/4q23_earnings_presentation_vfinal.txt
+2025-10-25 01:28:04,163 - deckmate.ingest.deck_loader - INFO - Writing 4q24_earnings_presentation.pdf chunks to data/processed/text/4q24_earnings_presentation.txt
+2025-10-25 01:28:04,702 - deckmate.ingest.deck_loader - INFO - Writing 4q21_earnings_presentation.pdf chunks to data/processed/text/4q21_earnings_presentation.txt
+2025-10-25 01:28:05,261 - deckmate.ingest.deck_loader - INFO - Writing 1q23_earnings_presentation.pdf chunks to data/processed/text/1q23_earnings_presentation.txt
+2025-10-25 01:28:05,804 - deckmate.ingest.deck_loader - INFO - Writing 2q24_earnings_presentation.pdf chunks to data/processed/text/2q24_earnings_presentation.txt
+2025-10-25 01:28:06,258 - deckmate.ingest.deck_loader - INFO - Writing 3q22_earnings_presentation.pdf chunks to data/processed/text/3q22_earnings_presentation.txt
+2025-10-25 01:28:06,813 - deckmate.ingest.deck_loader - INFO - Writing 2q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/2q23_earnings_presentation_vfinal.txt
+2025-10-25 01:28:07,264 - deckmate.ingest.deck_loader - INFO - Writing 1q25_earnings_presentation.pdf chunks to data/processed/text/1q25_earnings_presentation.txt
+2025-10-25 01:28:07,605 - deckmate.ingest.deck_loader - INFO - Writing 1Q20 Earnings Presentation.pdf chunks to data/processed/text/1Q20 Earnings Presentation.txt
+2025-10-25 01:28:08,048 - deckmate.ingest.deck_loader - INFO - Writing 2q22_earnings_presentation.pdf chunks to data/processed/text/2q22_earnings_presentation.txt
+2025-10-25 01:28:08,478 - deckmate.ingest.deck_loader - INFO - Writing 2q25_earnings_presentation.pdf chunks to data/processed/text/2q25_earnings_presentation.txt
+2025-10-25 01:28:08,863 - deckmate.ingest.deck_loader - INFO - Writing 2Q20 Earnings Presentation.pdf chunks to data/processed/text/2Q20 Earnings Presentation.txt
+2025-10-25 01:28:09,283 - deckmate.ingest.deck_loader - INFO - Writing 1q22_earnings_presentation.pdf chunks to data/processed/text/1q22_earnings_presentation.txt
+2025-10-25 01:28:09,689 - deckmate.ingest.deck_loader - INFO - Writing 4q20_earnings_presentation.pdf chunks to data/processed/text/4q20_earnings_presentation.txt
+2025-10-25 01:28:10,187 - deckmate.ingest.deck_loader - INFO - Writing 3q24_earnings_presentation.pdf chunks to data/processed/text/3q24_earnings_presentation.txt
+2025-10-25 01:28:10,667 - deckmate.ingest.deck_loader - INFO - Writing 4q22_earnings_presentation.pdf chunks to data/processed/text/4q22_earnings_presentation.txt
+2025-10-25 01:28:11,231 - deckmate.ingest.deck_loader - INFO - Writing 3q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/3q23_earnings_presentation_vfinal.txt
+2025-10-25 01:28:11,330 - deckmate.processing.chunker - INFO - Chunking 20 files with 16 workers
+2025-10-25 01:28:11,335 - deckmate.processing.chunker - INFO - Chunked 1q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:28:11,335 - deckmate.processing.chunker - INFO - Chunked 2q22_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:28:11,335 - deckmate.processing.chunker - INFO - Chunked 3q24_earnings_presentation.txt           ->   26 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 2q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 2q24_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 1Q20 Earnings Presentation.txt           ->   23 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 2Q20 Earnings Presentation.txt           ->   26 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 1q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 1q24_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 1q23_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 1q21_earnings_presentation.txt           ->    1 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 3q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 3q20_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-25 01:28:11,336 - deckmate.processing.chunker - INFO - Chunked 3q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 2q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 4q21_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 4q20_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 4q24_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 4q22_earnings_presentation.txt           ->   28 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Chunked 4q23_earnings_presentation_vfinal.txt    ->   27 chunks in 0.00s
+2025-10-25 01:28:11,337 - deckmate.processing.chunker - INFO - Finished chunking 20 files in 0.01s
+2025-10-25 01:28:16,032 - deckmate.vectorstore.store - INFO - Indexing 1Q20 Earnings Presentation.jsonl (23 passages)
+2025-10-25 01:28:17,458 - deckmate.chatbot.rag_pipeline - WARNING - Vector store collection empty. Run scripts/build_vectorstore.py after ingesting/chunking decks.
+2025-10-25 01:32:25,016 - deckmate.ingest.deck_loader - INFO - Writing 1q21_earnings_presentation.pdf chunks to data/processed/text/1q21_earnings_presentation.txt
+2025-10-25 01:32:25,479 - deckmate.ingest.deck_loader - INFO - Writing 1q24_earnings_presentation_vfinal.pdf chunks to data/processed/text/1q24_earnings_presentation_vfinal.txt
+2025-10-25 01:32:25,898 - deckmate.ingest.deck_loader - INFO - Writing 3q20_earnings_presentation.pdf chunks to data/processed/text/3q20_earnings_presentation.txt
+2025-10-25 01:32:26,396 - deckmate.ingest.deck_loader - INFO - Writing 4q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/4q23_earnings_presentation_vfinal.txt
+2025-10-25 01:32:26,894 - deckmate.ingest.deck_loader - INFO - Writing 4q24_earnings_presentation.pdf chunks to data/processed/text/4q24_earnings_presentation.txt
+2025-10-25 01:32:27,382 - deckmate.ingest.deck_loader - INFO - Writing 4q21_earnings_presentation.pdf chunks to data/processed/text/4q21_earnings_presentation.txt
+2025-10-25 01:32:27,753 - deckmate.ingest.deck_loader - INFO - Writing 1q23_earnings_presentation.pdf chunks to data/processed/text/1q23_earnings_presentation.txt
+2025-10-25 01:32:28,192 - deckmate.ingest.deck_loader - INFO - Writing 2q24_earnings_presentation.pdf chunks to data/processed/text/2q24_earnings_presentation.txt
+2025-10-25 01:32:28,638 - deckmate.ingest.deck_loader - INFO - Writing 3q22_earnings_presentation.pdf chunks to data/processed/text/3q22_earnings_presentation.txt
+2025-10-25 01:32:29,183 - deckmate.ingest.deck_loader - INFO - Writing 2q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/2q23_earnings_presentation_vfinal.txt
+2025-10-25 01:32:29,627 - deckmate.ingest.deck_loader - INFO - Writing 1q25_earnings_presentation.pdf chunks to data/processed/text/1q25_earnings_presentation.txt
+2025-10-25 01:32:29,961 - deckmate.ingest.deck_loader - INFO - Writing 1Q20 Earnings Presentation.pdf chunks to data/processed/text/1Q20 Earnings Presentation.txt
+2025-10-25 01:32:30,400 - deckmate.ingest.deck_loader - INFO - Writing 2q22_earnings_presentation.pdf chunks to data/processed/text/2q22_earnings_presentation.txt
+2025-10-25 01:32:30,825 - deckmate.ingest.deck_loader - INFO - Writing 2q25_earnings_presentation.pdf chunks to data/processed/text/2q25_earnings_presentation.txt
+2025-10-25 01:32:31,205 - deckmate.ingest.deck_loader - INFO - Writing 2Q20 Earnings Presentation.pdf chunks to data/processed/text/2Q20 Earnings Presentation.txt
+2025-10-25 01:32:31,620 - deckmate.ingest.deck_loader - INFO - Writing 1q22_earnings_presentation.pdf chunks to data/processed/text/1q22_earnings_presentation.txt
+2025-10-25 01:32:32,022 - deckmate.ingest.deck_loader - INFO - Writing 4q20_earnings_presentation.pdf chunks to data/processed/text/4q20_earnings_presentation.txt
+2025-10-25 01:32:32,523 - deckmate.ingest.deck_loader - INFO - Writing 3q24_earnings_presentation.pdf chunks to data/processed/text/3q24_earnings_presentation.txt
+2025-10-25 01:32:32,998 - deckmate.ingest.deck_loader - INFO - Writing 4q22_earnings_presentation.pdf chunks to data/processed/text/4q22_earnings_presentation.txt
+2025-10-25 01:32:33,559 - deckmate.ingest.deck_loader - INFO - Writing 3q23_earnings_presentation_vfinal.pdf chunks to data/processed/text/3q23_earnings_presentation_vfinal.txt
+2025-10-25 01:32:33,659 - deckmate.processing.chunker - INFO - Chunking 20 files with 16 workers
+2025-10-25 01:32:33,662 - deckmate.processing.chunker - INFO - Chunked 1q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:32:33,664 - deckmate.processing.chunker - INFO - Chunked 2q22_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:32:33,664 - deckmate.processing.chunker - INFO - Chunked 1q24_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 1q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 1Q20 Earnings Presentation.txt           ->   23 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 1q21_earnings_presentation.txt           ->    1 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 1q23_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 2q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 3q20_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 2Q20 Earnings Presentation.txt           ->   26 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 3q23_earnings_presentation_vfinal.txt    ->   25 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 3q22_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 2q24_earnings_presentation.txt           ->   24 chunks in 0.00s
+2025-10-25 01:32:33,665 - deckmate.processing.chunker - INFO - Chunked 4q21_earnings_presentation.txt           ->   29 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 2q25_earnings_presentation.txt           ->   25 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 4q20_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 3q24_earnings_presentation.txt           ->   26 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 4q24_earnings_presentation.txt           ->   27 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 4q22_earnings_presentation.txt           ->   28 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Chunked 4q23_earnings_presentation_vfinal.txt    ->   27 chunks in 0.00s
+2025-10-25 01:32:33,666 - deckmate.processing.chunker - INFO - Finished chunking 20 files in 0.01s
+2025-10-25 01:32:34,503 - deckmate.vectorstore.store - INFO - Indexing 1Q20 Earnings Presentation.jsonl (23 passages)
+2025-10-25 01:32:35,804 - deckmate.vectorstore.store - INFO - Indexing 1q21_earnings_presentation.jsonl (1 passages)
+2025-10-25 01:32:36,594 - deckmate.vectorstore.store - INFO - Indexing 1q22_earnings_presentation.jsonl (25 passages)
+2025-10-25 01:32:36,958 - deckmate.vectorstore.store - INFO - Indexing 1q23_earnings_presentation.jsonl (24 passages)
+2025-10-25 01:32:38,693 - deckmate.vectorstore.store - INFO - Indexing 1q24_earnings_presentation_vfinal.jsonl (25 passages)
+2025-10-25 01:32:39,124 - deckmate.vectorstore.store - INFO - Indexing 1q25_earnings_presentation.jsonl (25 passages)
+2025-10-25 01:32:39,709 - deckmate.vectorstore.store - INFO - Indexing 2Q20 Earnings Presentation.jsonl (26 passages)
+2025-10-25 01:32:40,762 - deckmate.vectorstore.store - INFO - Indexing 2q22_earnings_presentation.jsonl (24 passages)
+2025-10-25 01:32:41,242 - deckmate.vectorstore.store - INFO - Indexing 2q23_earnings_presentation_vfinal.jsonl (25 passages)
+2025-10-25 01:32:41,928 - deckmate.vectorstore.store - INFO - Indexing 2q24_earnings_presentation.jsonl (24 passages)
+2025-10-25 01:32:42,280 - deckmate.vectorstore.store - INFO - Indexing 2q25_earnings_presentation.jsonl (25 passages)
+2025-10-25 01:32:42,884 - deckmate.vectorstore.store - INFO - Indexing 3q20_earnings_presentation.jsonl (29 passages)
+2025-10-25 01:32:43,661 - deckmate.vectorstore.store - INFO - Indexing 3q22_earnings_presentation.jsonl (25 passages)
+2025-10-25 01:32:45,107 - deckmate.vectorstore.store - INFO - Indexing 3q23_earnings_presentation_vfinal.jsonl (25 passages)
+2025-10-25 01:32:45,549 - deckmate.vectorstore.store - INFO - Indexing 3q24_earnings_presentation.jsonl (26 passages)
+2025-10-25 01:32:46,268 - deckmate.vectorstore.store - INFO - Indexing 4q20_earnings_presentation.jsonl (27 passages)
+2025-10-25 01:32:46,742 - deckmate.vectorstore.store - INFO - Indexing 4q21_earnings_presentation.jsonl (29 passages)
+2025-10-25 01:32:47,543 - deckmate.vectorstore.store - INFO - Indexing 4q22_earnings_presentation.jsonl (28 passages)
+2025-10-25 01:32:48,010 - deckmate.vectorstore.store - INFO - Indexing 4q23_earnings_presentation_vfinal.jsonl (27 passages)
+2025-10-25 01:32:48,434 - deckmate.vectorstore.store - INFO - Indexing 4q24_earnings_presentation.jsonl (27 passages)

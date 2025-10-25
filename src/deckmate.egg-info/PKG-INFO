@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: deckmate
+Version: 0.1.0
+Summary: PPTX-powered RAG chatbot
+Requires-Python: >=3.9
+Requires-Dist: python-pptx
+Requires-Dist: pdfplumber
+Requires-Dist: PyYAML
+Requires-Dist: chromadb>=0.5
+Requires-Dist: openai>=1.14
+Requires-Dist: python-dotenv>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Provides-Extra: ui
+Requires-Dist: streamlit>=1.33; extra == "ui"

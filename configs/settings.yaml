@@ -1,0 +1,32 @@
+app:
+  name: deckmate
+  environment: dev
+
+documents:
+  glob_pattern: "data/raw/pptx/**/*"
+  include_extensions:
+    - .pptx
+    - .pdf
+  slide_notes: true
+  max_file_size_mb: 25
+
+processing:
+  chunk_size: 800
+  chunk_overlap: 200
+  splitter: recursive_character
+
+embeddings:
+  provider: openai
+  model: text-embedding-3-large
+
+vectorstore:
+  provider: chroma
+  persist_directory: "vectorstore"
+  metadata_fields:
+    - deck
+    - slide
+
+llm:
+  provider: openai
+  model: gpt-4o-mini
+  temperature: 0.2
